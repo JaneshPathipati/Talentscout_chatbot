@@ -23,5 +23,6 @@ Thumbs.db
 
 # API keys / secrets
 *.env
+.env
 config.json
 secrets.json

@@ -106,5 +106,40 @@
       "What tooling or libraries do you prefer with java, and why?"
     ],
     "timestamp": "2025-08-27T09:51:53.790978Z"
+  },
+  {
+    "name": "Janesh",
+    "email_masked": "p***@gmail.com",
+    "phone_masked": "+** *****4453",
+    "experience_years": 0.0,
+    "desired_positions": [
+      "SDE"
+    ],
+    "location": "Vadodara ,India",
+    "tech_stack": [
+      "Python",
+      "numpy",
+      "mysql",
+      "cursor"
+    ],
+    "questions": [
+      "Describe a recent project where you used Python. What challenges did you face?",
+      "Explain a common pitfall in Python and how you avoid it.",
+      "Given a performance issue related to Python, how would you diagnose and fix it?",
+      "What tooling or libraries do you prefer with Python, and why?",
+      "Describe a recent project where you used numpy. What challenges did you face?",
+      "Explain a common pitfall in numpy and how you avoid it.",
+      "Given a performance issue related to numpy, how would you diagnose and fix it?",
+      "What tooling or libraries do you prefer with numpy, and why?",
+      "Describe a recent project where you used mysql. What challenges did you face?",
+      "Explain a common pitfall in mysql and how you avoid it.",
+      "Given a performance issue related to mysql, how would you diagnose and fix it?",
+      "What tooling or libraries do you prefer with mysql, and why?",
+      "Describe a recent project where you used cursor. What challenges did you face?",
+      "Explain a common pitfall in cursor and how you avoid it.",
+      "Given a performance issue related to cursor, how would you diagnose and fix it?",
+      "What tooling or libraries do you prefer with cursor, and why?"
+    ],
+    "timestamp": "2025-08-27T12:18:58.769766Z"
   }
 ]

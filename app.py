@@ -443,6 +443,17 @@ def main() -> None:
 **Tech Stack**: {techs}
 """
         )
+        # Show the generated questions with the user's answers
+        qa_questions = list(cand.questions or [])
+        qa_answers = list(st.session_state.get("question_answers", []) or [])
+        if qa_questions and qa_answers:
+            st.markdown("\n**Interview Questions and Answers**")
+            total = min(len(qa_questions), len(qa_answers))
+            for i in range(total):
+                q = qa_questions[i]
+                a = qa_answers[i]
+                st.markdown(f"{i+1}. {q}")
+                st.markdown(f"- Answer: {a}")
         try:
             if not st.session_state.get("_saved_once"):
                 save_candidate(cand)

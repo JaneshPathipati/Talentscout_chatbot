@@ -129,23 +129,17 @@ Rationale: The system prompt keeps the assistant goal-aligned; the next-field pr
 - Emails and phone numbers are masked before storage; raw PII is not persisted.
 - To delete local data files: remove `data.json` and any exported `data.csv`.
 
-## Deployment (Railway)
+## Deployment (Streamlit cloud community)
 
-- Variables: set `GROK_API_KEY`
-- Procfile:
+Secrets:
+Add GROK_API_KEY in Streamlit → Project → Settings → Secrets.
+Example in secrets.toml:
 
-```text
-web: streamlit run app.py --server.port=$PORT --server.address=0.0.0.0
-```
+GROK_API_KEY = "your_api_key_here"
 
-- Notes: Railway sets the `$PORT`. Streamlit must bind to `0.0.0.0`.
 
-## Optional Enhancements
-
-- Sentiment and tone hints (langdetect + simple rules; or a future model)
-- Multilingual support (detect language, optionally translate via LLM)
-- UI polish (avatars, theme, better grouping/formatting)
-- Performance: cache candidate summaries or pre-generated questions
+Procfile:
+Not needed for Streamlit Cloud. It automatically detects and runs streamlit run app.py.
 
 ## Challenges & Solutions
 
